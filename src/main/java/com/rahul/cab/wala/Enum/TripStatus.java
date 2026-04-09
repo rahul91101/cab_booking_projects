@@ -1,0 +1,14 @@
+package com.rahul.cab.wala.Enum;
+
+public enum TripStatus {
+    REQUESTED,
+    DRIVER_ASSIGNED,
+    DRIVER_ARRIVED,
+    PROGRESS,
+    COMPLETED,
+    CANCELLED_BY_USER,
+    CANCELLED_BY_DRIVER,
+    NO_DRIVER_AVAILABLE,
+    PAYMENT_PENDING,
+    PAYMENT_COMPLETED
+}
